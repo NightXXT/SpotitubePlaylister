@@ -1,0 +1,39 @@
+{
+  "name": "playlist-sugestiva",
+  "version": "0.1.0",
+  "description": "App desktop para sugerir playlists e criar no Spotify apos aprovacao.",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "keywords": [
+    "spotify",
+    "playlist",
+    "electron",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.playlistsugestiva.app",
+    "productName": "Playlist Sugestiva",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ]
+    }
+  }
+}
